@@ -83276,6 +83276,33 @@ entries:
           url: https://github.com/giantswarm/teleport-operator/issues
       io.giantswarm.application.audience: giantswarm
       io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/teleport-operator-0.16.1.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/teleport-operator/refs/tags/v0.16.1/README.md
+      io.giantswarm.application.team: shield
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/teleport-operator/refs/tags/v0.16.1/helm/teleport-operator/values.schema.json
+    apiVersion: v1
+    appVersion: 0.16.1
+    created: "2026-11-30T16:26:30.51412682Z"
+    description: Teleport operator
+    digest: 03bb1abf8856680abc14bf369ef89898dacb33fa65a42c9c932cd04cc331b71e
+    home: https://github.com/giantswarm/teleport-operator
+    icon: https://s.giantswarm.io/app-icons/teleport/1/light.png
+    keywords:
+    - teleport
+    maintainers:
+    - email: team-shield@giantswarm.io
+      name: giantswarm/team-shield
+    name: teleport-operator
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/teleport-operator-0.16.1.tgz
+    version: 0.16.1
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/teleport-operator/issues
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "true"
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/teleport-operator-0.15.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/teleport-operator/refs/tags/v0.15.0/README.md
       io.giantswarm.application.team: shield
@@ -88833,4 +88860,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-11-30T09:24:39.781747813Z"
+generated: "2026-11-30T16:26:30.512780267Z"

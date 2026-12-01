@@ -72452,6 +72452,28 @@ entries:
           url: https://github.com/giantswarm/organization-operator/issues
       io.giantswarm.application.audience: giantswarm
       io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/organization-operator-2.3.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/organization-operator/refs/tags/v2.3.0/README.md
+      io.giantswarm.application.team: shield
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/organization-operator/refs/tags/v2.3.0/helm/organization-operator/values.schema.json
+    apiVersion: v1
+    appVersion: 2.3.0
+    created: "2026-12-01T13:20:35.397998278Z"
+    description: Chart holding organization-operator.
+    digest: d206cf2a92c637aae84b6f21c5bfd494310c8e6d4da35b23e804d1ac0a453012
+    home: https://github.com/giantswarm/organization-operator
+    icon: https://s.giantswarm.io/app-icons/organization-operator/1/dark.svg
+    name: organization-operator
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/organization-operator-2.3.0.tgz
+    version: 2.3.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/organization-operator/issues
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "true"
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/organization-operator-2.2.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/organization-operator/refs/tags/v2.2.0/README.md
       io.giantswarm.application.team: shield
@@ -89011,4 +89033,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-01T12:38:41.377274505Z"
+generated: "2026-12-01T13:20:35.397240096Z"

@@ -60273,6 +60273,31 @@ entries:
       artifacthub.io/links: |
         - name: Support
           url: https://github.com/giantswarm/kyverno-policies-ux/issues
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/kyverno-policies-ux-0.16.1.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/kyverno-policies-ux/refs/tags/v0.16.1/README.md
+      io.giantswarm.application.team: honeybadger
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/kyverno-policies-ux/refs/tags/v0.16.1/helm/kyverno-policies-ux/values.schema.json
+    apiVersion: v2
+    appVersion: 0.16.1
+    created: "2026-12-01T14:15:29.076182681Z"
+    description: Giant Swarm policies supporting user experience.
+    digest: 0cf6e49e324002883d3cd9498b55dd802f56ba89ae238584b6fa85741ee6e2fd
+    home: https://github.com/giantswarm/kyverno-policies-ux
+    icon: https://s.giantswarm.io/app-icons/kyverno/1/light.svg
+    keywords:
+    - kyverno
+    - policy
+    name: kyverno-policies-ux
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/kyverno-policies-ux-0.16.1.tgz
+    version: 0.16.1
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/kyverno-policies-ux/issues
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/kyverno-policies-ux-0.16.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/kyverno-policies-ux/refs/tags/v0.16.0/README.md
       io.giantswarm.application.team: honeybadger
@@ -89060,4 +89085,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-01T13:26:51.661664927Z"
+generated: "2026-12-01T14:15:29.075294002Z"

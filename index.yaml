@@ -31382,6 +31382,27 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/capa-iam-operator/issues
       config.giantswarm.io/version: 1.x.x
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/capa-iam-operator-4.0.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/capa-iam-operator/refs/tags/v4.0.0/README.md
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/capa-iam-operator/refs/tags/v4.0.0/helm/capa-iam-operator/values.schema.json
+    apiVersion: v2
+    appVersion: 4.0.0
+    created: "2026-12-02T13:43:46.032050053Z"
+    description: Operator for managing IAM roles for CAPA clusters
+    digest: b09356ecd7e8fc0c787171332880244679cccf4e41ae60001fff0c416917b593
+    home: https://github.com/giantswarm/capa-iam-operator
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/dark.svg
+    name: capa-iam-operator
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/capa-iam-operator-4.0.0.tgz
+    version: 4.0.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/capa-iam-operator/issues
+      config.giantswarm.io/version: 1.x.x
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/capa-iam-operator-3.1.1.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/capa-iam-operator/refs/tags/v3.1.1/README.md
       io.giantswarm.application.team: phoenix
@@ -89217,4 +89238,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-02T12:02:11.354806701Z"
+generated: "2026-12-02T13:43:46.031079264Z"

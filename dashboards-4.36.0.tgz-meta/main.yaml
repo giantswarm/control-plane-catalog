@@ -1,0 +1,11 @@
+annotations:
+  application.giantswarm.io/team: atlas
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/dashboards/issues\n"
+chartApiVersion: v2
+chartFile: dashboards-4.36.0.tgz
+dateCreated: '2026-12-03T13:59:50.410495Z'
+digest: dd1e6e4cecd013f54df4338685898f38442593e90d3ba10964952f3ef2897fb9
+home: https://github.com/giantswarm/dashboards
+icon: https://s.giantswarm.io/app-icons/grafana/1/light.svg

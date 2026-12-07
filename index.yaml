@@ -72869,6 +72869,34 @@ entries:
       artifacthub.io/links: |
         - name: Support
           url: https://github.com/giantswarm/pagerduty-config/issues
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/pagerduty-config-0.28.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/pagerduty-config/refs/tags/v0.28.0/README.md
+      io.giantswarm.application.team: atlas
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/pagerduty-config/refs/tags/v0.28.0/helm/pagerduty-config/values.schema.json
+    apiVersion: v2
+    appVersion: 0.28.0
+    created: "2026-12-07T12:32:15.99408982Z"
+    description: Crossplane-managed PagerDuty configuration for Giant Swarm
+    digest: c55ded2fd395f32a2151053c0437a9530584589f8e5d7b432fd5ebcf762eeaf7
+    home: https://github.com/giantswarm/pagerduty-config
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    keywords:
+    - pagerduty
+    - crossplane
+    - oncall
+    maintainers:
+    - email: atlas@giantswarm.io
+      name: team-atlas
+    name: pagerduty-config
+    type: application
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/pagerduty-config-0.28.0.tgz
+    version: 0.28.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/pagerduty-config/issues
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/pagerduty-config-0.27.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/pagerduty-config/refs/tags/v0.27.0/README.md
       io.giantswarm.application.team: atlas
@@ -89246,4 +89274,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-07T11:56:41.691481321Z"
+generated: "2026-12-07T12:32:15.990149763Z"

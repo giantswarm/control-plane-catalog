@@ -1,0 +1,12 @@
+annotations:
+  application.giantswarm.io/team: atlas
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/tempo-app/issues\n- name:\
+    \ Upstream project\n  url: https://github.com/grafana-community/helm-charts/blob/main/charts/tempo-distributed\n"
+chartApiVersion: v2
+chartFile: tempo-0.19.0.tgz
+dateCreated: '2026-12-07T12:56:58.197498Z'
+digest: 6f7ea5f80a473a7b4c730aa137cc2f814f46d8ecac6c7c26192a199511a04566
+home: https://github.com/giantswarm/tempo-app
+icon: https://s.giantswarm.io/app-icons/grafana-tempo/1/light.svg

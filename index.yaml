@@ -38600,6 +38600,26 @@ entries:
       artifacthub.io/links: |
         - name: Support
           url: https://github.com/giantswarm/cluster-apps-operator/issues
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/cluster-apps-operator-3.10.2.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-apps-operator/refs/tags/v3.10.2/README.md
+      io.giantswarm.application.team: honeybadger
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/cluster-apps-operator/refs/tags/v3.10.2/helm/cluster-apps-operator/values.schema.json
+    apiVersion: v2
+    appVersion: 3.10.2
+    created: "2026-12-08T12:48:37.250391645Z"
+    description: Chart holding cluster-apps-operator.
+    digest: 318e5d05379fe2c121c9cb3635ca715c51cf48039509348320341f6e734b8c7c
+    home: https://github.com/giantswarm/cluster-apps-operator
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/dark.svg
+    name: cluster-apps-operator
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/cluster-apps-operator-3.10.2.tgz
+    version: 3.10.2
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-apps-operator/issues
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/cluster-apps-operator-3.10.1.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-apps-operator/refs/tags/v3.10.1/README.md
       io.giantswarm.application.team: honeybadger
@@ -89539,4 +89559,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-08T09:50:27.367307368Z"
+generated: "2026-12-08T12:48:37.249629204Z"

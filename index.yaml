@@ -39770,6 +39770,27 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/cluster-cleaner/issues
       config.giantswarm.io/version: 1.x.x
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/cluster-cleaner-0.13.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-cleaner/refs/tags/v0.13.0/README.md
+      io.giantswarm.application.team: tenet
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/cluster-cleaner/refs/tags/v0.13.0/helm/cluster-cleaner/values.schema.json
+    apiVersion: v2
+    appVersion: 0.13.0
+    created: "2026-12-08T09:50:27.3679115Z"
+    description: Operator for deleting test clusters
+    digest: 8136e00e8e4602c92ee545f9e6ac49030ffc33fff275851a9f5214aa6c3ffe09
+    home: https://github.com/giantswarm/cluster-cleaner
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/dark.svg
+    name: cluster-cleaner
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/cluster-cleaner-0.13.0.tgz
+    version: 0.13.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-cleaner/issues
+      config.giantswarm.io/version: 1.x.x
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/cluster-cleaner-0.12.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-cleaner/refs/tags/v0.12.0/README.md
       io.giantswarm.application.team: tenet
@@ -89518,4 +89539,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-08T09:02:14.674950492Z"
+generated: "2026-12-08T09:50:27.367307368Z"

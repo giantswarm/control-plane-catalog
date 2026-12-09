@@ -36498,6 +36498,27 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/cluster-api-provider-aws-app/issues
       config.giantswarm.io/version: 1.x.x
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/cluster-api-provider-aws-2.45.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-api-provider-aws-app/refs/tags/v2.45.0/README.md
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/cluster-api-provider-aws-app/refs/tags/v2.45.0/helm/cluster-api-provider-aws/values.schema.json
+    apiVersion: v2
+    appVersion: 2.45.0
+    created: "2026-12-09T13:03:13.725010897Z"
+    description: Helm chart for cluster-api-provider-aws.
+    digest: cebfa93a96400f6d85693d9438c79ea02cc1f84b87de107e187395c5b168c572
+    home: https://github.com/giantswarm/cluster-api-provider-aws-app
+    icon: https://s.giantswarm.io/app-icons/aws/2/dark.svg
+    name: cluster-api-provider-aws
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/cluster-api-provider-aws-2.45.0.tgz
+    version: 2.45.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-api-provider-aws-app/issues
+      config.giantswarm.io/version: 1.x.x
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/cluster-api-provider-aws-2.44.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-api-provider-aws-app/refs/tags/v2.44.0/README.md
       io.giantswarm.application.team: phoenix
@@ -89770,4 +89791,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-09T12:53:08.055407258Z"
+generated: "2026-12-09T13:03:13.718139047Z"

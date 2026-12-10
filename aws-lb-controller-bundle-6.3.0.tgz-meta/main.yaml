@@ -1,0 +1,11 @@
+annotations:
+  application.giantswarm.io/team: phoenix
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/aws-lb-controller-bundle/issues\n"
+chartApiVersion: v2
+chartFile: aws-lb-controller-bundle-6.3.0.tgz
+dateCreated: '2026-12-10T08:38:43.361310Z'
+digest: 58415941f4be00a0bd27a84a107ad7146a950f4171b3662eed621c3aad6a35d3
+home: https://github.com/giantswarm/aws-lb-controller-bundle
+icon: https://s.giantswarm.io/app-icons/aws/2/light.svg

@@ -12,7 +12,7 @@ annotations:
     \ Upstream project\n  url: https://github.com/dexidp/dex/\n"
 chartApiVersion: v2
 chartFile: dex-app-3.9.0.tgz
-dateCreated: '2026-12-11T11:43:50.918091Z'
-digest: 7bfb9cf451169c93c7c7cb8950ae2e2be0e450dae7802fc4b8d80c03f4c4cb3b
+dateCreated: '2026-12-11T11:45:10.552734Z'
+digest: ca50f82d9fc28040677f8d62c2c43e5e30df9114d287b5d0d38428ee07a449cd
 home: https://github.com/giantswarm/dex-app
 icon: https://s.giantswarm.io/app-icons/dex/2/icon_light.svg

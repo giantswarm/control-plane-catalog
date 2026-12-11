@@ -44363,14 +44363,14 @@ entries:
       io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/dex-app/refs/tags/v3.9.0/helm/dex-app/values.schema.json
     apiVersion: v2
     appVersion: 3.9.0
-    created: "2026-12-11T11:41:43.246205297Z"
+    created: "2026-12-11T11:43:52.068998614Z"
     dependencies:
     - name: dex
       repository: ""
       version: 0.26.0
     description: OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable
       connectors
-    digest: 6d27666664d181c254d41b1bf74bdd551abd38843ce1e14b57913d7e3a04ce1c
+    digest: 7bfb9cf451169c93c7c7cb8950ae2e2be0e450dae7802fc4b8d80c03f4c4cb3b
     home: https://github.com/giantswarm/dex-app
     icon: https://s.giantswarm.io/app-icons/dex/2/icon_light.svg
     keywords:
@@ -90247,4 +90247,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-11T11:41:43.24170488Z"
+generated: "2026-12-11T11:43:52.065080683Z"

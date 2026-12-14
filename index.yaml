@@ -534,19 +534,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/app-admission-controller-0.24.1.tgz
     version: 0.24.1
-  - annotations:
-      application.giantswarm.io/team: honeybadger
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 0.24.0
-    created: "2023-12-12T13:24:02.126403842Z"
-    description: app-admission-controller validates and defaults app CRs
-    digest: 2c32075b5fe03fa642eec238e83921e8a22f4da8a239e7f8f2c1637d732e7049
-    home: https://github.com/giantswarm/app-admission-controller
-    name: app-admission-controller
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/app-admission-controller-0.24.0.tgz
-    version: 0.24.0
   app-exporter:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -1407,24 +1394,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/athena-1.12.2.tgz
     version: 1.12.2
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/athena-1.12.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/control-plane-catalog/athena-1.12.1.tgz-meta/README.md
-      application.giantswarm.io/team: bigmac
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/control-plane-catalog/athena-1.12.1.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 1.12.1
-    created: "2023-12-12T10:17:53.363735706Z"
-    description: A service providing non-sensitive information about your cluster
-      to clients
-    digest: 027094d5acb2f83c64a6c0678ae6923f5e2292ae19015e9775f27e3074ee72a1
-    home: https://github.com/giantswarm/athena
-    icon: https://s.giantswarm.io/app-icons/athena/1/light.svg
-    name: athena
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/athena-1.12.1.tgz
-    version: 1.12.1
   aws-admission-controller:
   - annotations:
       application.giantswarm.io/team: phoenix
@@ -2044,19 +2013,6 @@ entries:
       application.giantswarm.io/team: phoenix
       config.giantswarm.io/version: 1.x.x
     apiVersion: v1
-    appVersion: 15.0.0
-    created: "2023-12-13T15:38:27.69150919Z"
-    description: The aws-operator manages Kubernetes clusters running on AWS.
-    digest: 3d971cc0f08e3bcc89d7f9c7839bde9fd6a198c86f9772d8692fa071fe834764
-    home: https://github.com/giantswarm/aws-operator
-    name: aws-operator
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/aws-operator-15.0.0.tgz
-    version: 15.0.0
-  - annotations:
-      application.giantswarm.io/team: phoenix
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
     appVersion: 15.0.0-patch2
     created: "2024-03-04T12:34:16.570410506Z"
     description: The aws-operator manages Kubernetes clusters running on AWS.
@@ -2092,19 +2048,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/aws-operator-14.24.1-patch1.tgz
     version: 14.24.1-patch1
-  - annotations:
-      application.giantswarm.io/team: phoenix
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 14.23.1
-    created: "2023-12-14T08:47:44.371425924Z"
-    description: The aws-operator manages Kubernetes clusters running on AWS.
-    digest: 34a028012faafc46023133aff5562a3e42df31e69e6f89be670245cc850c3a41
-    home: https://github.com/giantswarm/aws-operator
-    name: aws-operator
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/aws-operator-14.23.1.tgz
-    version: 14.23.1
   - annotations:
       application.giantswarm.io/team: phoenix
       config.giantswarm.io/version: 1.x.x
@@ -31993,40 +31936,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/backstage-0.13.0.tgz
     version: 0.13.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/backstage-0.12.2.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/control-plane-catalog/backstage-0.12.2.tgz-meta/README.md
-      application.giantswarm.io/team: team-honeybadger
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/control-plane-catalog/backstage-0.12.2.tgz-meta/values.schema.json
-      ui.giantswarm.io/logo: https://s.giantswarm.io/app-icons/backstage/1/logo.svg
-    apiVersion: v1
-    appVersion: 0.12.2
-    created: "2023-12-14T08:16:22.419851153Z"
-    description: The Giant Swarm developer portal.
-    digest: 631f4bea52c27697093827001470a6c1ff99c73a652ca41ad48bd4275c75531d
-    home: https://github.com/giantswarm/backstage
-    icon: https://s.giantswarm.io/app-icons/backstage/1/icon.svg
-    name: backstage
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/backstage-0.12.2.tgz
-    version: 0.12.2
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/backstage-0.12.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/control-plane-catalog/backstage-0.12.1.tgz-meta/README.md
-      application.giantswarm.io/team: team-honeybadger
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/control-plane-catalog/backstage-0.12.1.tgz-meta/values.schema.json
-      ui.giantswarm.io/logo: https://s.giantswarm.io/app-icons/backstage/1/logo.svg
-    apiVersion: v1
-    appVersion: 0.12.1
-    created: "2023-12-13T09:58:52.383886585Z"
-    description: The Giant Swarm developer portal.
-    digest: 8da2e505ce3570573b861a748b73d76e3c7910eeaf7214c1fb4d5fa7560b6e8d
-    home: https://github.com/giantswarm/backstage
-    icon: https://s.giantswarm.io/app-icons/backstage/1/icon.svg
-    name: backstage
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/backstage-0.12.1.tgz
-    version: 0.12.1
   caicloud-event-exporter-app:
   - annotations:
       application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/caicloud-event-exporter-app-0.2.3.tgz-meta/main.yaml
@@ -37861,45 +37770,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/cluster-api-provider-aws-2.9.0.tgz
     version: 2.9.0
-  - annotations:
-      application.giantswarm.io/team: phoenix
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 2.8.1
-    created: "2023-12-14T11:33:28.243505773Z"
-    description: Helm chart for cluster-api-provider-aws.
-    digest: 81ecd87b8a876cf134c8d6fb8a374d3a9618122afdf4e793588b8faf9111f11c
-    home: https://github.com/giantswarm/cluster-api-provider-aws-app
-    name: cluster-api-provider-aws
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/cluster-api-provider-aws-2.8.1.tgz
-    version: 2.8.1
-  - annotations:
-      application.giantswarm.io/team: phoenix
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 2.8.0
-    created: "2023-12-13T10:28:58.49371543Z"
-    description: Helm chart for cluster-api-provider-aws.
-    digest: c4fbb415e69862e79d76b38b525b72b0e349ce7c00206da9892059ad50b335f0
-    home: https://github.com/giantswarm/cluster-api-provider-aws-app
-    name: cluster-api-provider-aws
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/cluster-api-provider-aws-2.8.0.tgz
-    version: 2.8.0
-  - annotations:
-      application.giantswarm.io/team: phoenix
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 2.7.1
-    created: "2023-12-07T12:55:25.790262812Z"
-    description: Helm chart for cluster-api-provider-aws.
-    digest: 1162d6373809bf6d2f79c6ad479c9c98cd256b42b3b34fc1acbb0cad44931f53
-    home: https://github.com/giantswarm/cluster-api-provider-aws-app
-    name: cluster-api-provider-aws
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/cluster-api-provider-aws-2.7.1.tgz
-    version: 2.7.1
   cluster-api-provider-azure:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -40528,19 +40398,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/cluster-service-2.3.3.tgz
     version: 2.3.3
-  - annotations:
-      application.giantswarm.io/team: rocket
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 2.3.2
-    created: "2023-12-11T12:38:44.312044384Z"
-    description: Helm chart for cluster-service.
-    digest: a0bcaa7ed18ddd5195f8953af2ee1bfb5760f55bce31ec234c09602a60caddd2
-    home: https://github.com/giantswarm/cluster-service
-    name: cluster-service
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/cluster-service-2.3.2.tgz
-    version: 2.3.2
   config-controller:
   - annotations:
       application.giantswarm.io/team: honeybadger
@@ -49060,32 +48917,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/etcd-backup-operator-4.5.0.tgz
     version: 4.5.0
-  - annotations:
-      application.giantswarm.io/team: team-turtles
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 4.4.6
-    created: "2023-12-11T13:09:32.343884242Z"
-    description: Helm chart for etcd-backup-operator.
-    digest: 5f5a3180a8eb7450cd08507906350bb13e88ac53e0ecc9c8a062d8e5974edb59
-    home: https://github.com/giantswarm/etcd-backup-operator
-    name: etcd-backup-operator
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/etcd-backup-operator-4.4.6.tgz
-    version: 4.4.6
-  - annotations:
-      application.giantswarm.io/team: team-turtles
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 4.4.5
-    created: "2023-12-07T16:48:44.530225254Z"
-    description: Helm chart for etcd-backup-operator.
-    digest: 5c1a736d3ca76bfbbba1f65b02b82d8fe6c693e3622816d14e49e4ee4b18931a
-    home: https://github.com/giantswarm/etcd-backup-operator
-    name: etcd-backup-operator
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/etcd-backup-operator-4.4.5.tgz
-    version: 4.4.5
   etcd-kubernetes-resources-count-exporter:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -49633,20 +49464,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/event-exporter-app-0.12.0.tgz
     version: 0.12.0
-  - annotations:
-      application.giantswarm.io/team: phoenix
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: v0.10
-    created: "2023-12-11T15:13:17.530133094Z"
-    description: The event-exporter-app runs on Control Planes to watch and act upon
-      Kubernetes events.
-    digest: 601bca295c3196bb94c1863f3f9cae8560364db6f3e54c9a3dbaad37acc1cd9a
-    home: https://github.com/opsgenie/kubernetes-event-exporter
-    name: event-exporter-app
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/event-exporter-app-0.11.1.tgz
-    version: 0.11.1
   exception-recommender:
   - annotations:
       application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/exception-recommender-0.2.0.tgz-meta/main.yaml
@@ -49699,22 +49516,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/exception-recommender-0.1.0.tgz
     version: 0.1.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/exception-recommender-0.0.7.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/control-plane-catalog/exception-recommender-0.0.7.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/control-plane-catalog/exception-recommender-0.0.7.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-11T15:08:23.62558961Z"
-    description: A Helm chart for exception-recommender, which creates PolicyExceptionDrafts
-      from Kyverno's PolicyReport results.
-    digest: 29b598c331c64a742b141882351136abd83bac222fe8b8603c737eb25e8f1e04
-    home: https://github.com/giantswarm/exception-recommender
-    name: exception-recommender
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/exception-recommender-0.0.7.tgz
-    version: 0.0.7
   falco:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -50319,39 +50120,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/falco-0.7.2.tgz
     version: 0.7.2
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/falco-0.7.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/control-plane-catalog/falco-0.7.1.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/control-plane-catalog/falco-0.7.1.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-      ui.giantswarm.io/logo: https://s.giantswarm.io/app-icons/falco/2/logo_dark.svg
-    apiVersion: v2
-    appVersion: 0.35.1
-    created: "2023-12-14T12:41:28.660325579Z"
-    dependencies:
-    - name: falco
-      repository: ""
-      version: 3.8.1
-    - name: falco-exporter
-      repository: ""
-      version: 0.9.7
-    - name: falcosidekick
-      repository: ""
-      version: 0.7.5
-    description: A Helm chart for falco
-    digest: a3c183cc840d5a5094360404c70adf3a8f22faff13654febde9e2adf42e79a5b
-    home: https://github.com/giantswarm/falco-app
-    icon: https://s.giantswarm.io/app-icons/falco/2/icon_dark.svg
-    maintainers:
-    - name: Giant Swarm applications team
-      url: https://github.com/giantswarm/falco-app
-    name: falco
-    sources:
-    - https://github.com/giantswarm/falco-app
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/falco-0.7.1.tgz
-    version: 0.7.1
   fluent-logshipping-app:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -54744,22 +54512,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/happa-1.62.0.tgz
     version: 1.62.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/happa-1.61.3.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/control-plane-catalog/happa-1.61.3.tgz-meta/README.md
-      application.giantswarm.io/team: team-honeybadger
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/control-plane-catalog/happa-1.61.3.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 1.61.3
-    created: "2023-12-13T12:11:47.854188187Z"
-    description: Web user interface for Giant Swarm Kubernetes as a Service.
-    digest: 2cf999414e2cabcc04ec42465e5292e3094635f86e46ca53d8c6cb97d3db9fab
-    home: https://github.com/giantswarm/happa
-    name: happa
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/happa-1.61.3.tgz
-    version: 1.61.3
   image-distribution-operator:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -56532,30 +56284,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/ingress-nginx-3.4.1.tgz
     version: 3.4.1
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/ingress-nginx-3.4.0.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/control-plane-catalog/ingress-nginx-3.4.0.tgz-meta/README.md
-      application.giantswarm.io/team: team-cabbage
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/control-plane-catalog/ingress-nginx-3.4.0.tgz-meta/values.schema.json
-      ui.giantswarm.io/logo: https://s.giantswarm.io/app-icons/ingress-nginx/2/logo_dark.svg
-    apiVersion: v2
-    appVersion: 1.9.4
-    created: "2023-12-13T13:21:50.099607793Z"
-    description: Ingress controller for Kubernetes using NGINX as a reverse proxy
-      and load balancer
-    digest: cdeb589094c0853dbf5996711976ac1a368e2923160e29936cce3e2471681767
-    home: https://github.com/giantswarm/ingress-nginx-app
-    icon: https://s.giantswarm.io/app-icons/ingress-nginx/2/icon_dark.svg
-    keywords:
-    - ingress
-    - nginx
-    kubeVersion: '>=1.20.0-0'
-    name: ingress-nginx
-    sources:
-    - https://github.com/kubernetes/ingress-nginx
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/ingress-nginx-3.4.0.tgz
-    version: 3.4.0
   k6-operator:
   - annotations:
       io.giantswarm.application.audience: giantswarm
@@ -61813,22 +61541,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/kyverno-policy-operator-0.0.7.tgz
     version: 0.0.7
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/kyverno-policy-operator-0.0.6.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/control-plane-catalog/kyverno-policy-operator-0.0.6.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/control-plane-catalog/kyverno-policy-operator-0.0.6.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-12T02:03:05.465483868Z"
-    description: A Helm chart for kyverno-policy-operator, which creates PolicyExceptions
-      based on PolicyExceptionsDraft resources.
-    digest: 0dd4d2e8b00a5014839bc4ba5c4f3c5d981c96a3df5d11459c817b84e6eb02f7
-    home: https://github.com/giantswarm/kyverno-policy-operator
-    name: kyverno-policy-operator
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/kyverno-policy-operator-0.0.6.tgz
-    version: 0.0.6
   local-path-provisioner:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -65014,62 +64726,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/loki-0.14.8.tgz
     version: 0.14.8
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/loki-0.14.7.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/control-plane-catalog/loki-0.14.7.tgz-meta/README.md
-      application.giantswarm.io/team: atlas
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/control-plane-catalog/loki-0.14.7.tgz-meta/values.schema.json
-      ui.giantswarm.io/logo: https://s.giantswarm.io/app-icons/grafana-loki/2/dark.svg
-    apiVersion: v2
-    appVersion: 2.9.3
-    created: "2023-12-12T10:32:00.469450925Z"
-    dependencies:
-    - condition: loki.enabled
-      name: loki
-      repository: https://grafana.github.io/helm-charts
-      version: 5.40.1
-    description: Helm chart for Grafana Loki in simple, scalable mode
-    digest: f7d4201063a590978f0d9c72818340a4ec84615a2f7c83852b850ab738c69ade
-    home: https://github.com/giantswarm/loki-app
-    icon: https://s.giantswarm.io/app-icons/loki-stack/1/dark.svg
-    maintainers:
-    - email: team-atlas@giantswarm.io
-      name: giantswarm/team-atlas
-    name: loki
-    sources:
-    - https://github.com/giantswarm/loki-app
-    type: application
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/loki-0.14.7.tgz
-    version: 0.14.7
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/loki-0.14.6.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/control-plane-catalog/loki-0.14.6.tgz-meta/README.md
-      application.giantswarm.io/team: atlas
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/control-plane-catalog/loki-0.14.6.tgz-meta/values.schema.json
-      ui.giantswarm.io/logo: https://s.giantswarm.io/app-icons/grafana-loki/2/dark.svg
-    apiVersion: v2
-    appVersion: 2.9.3
-    created: "2023-12-11T16:33:06.658641105Z"
-    dependencies:
-    - condition: loki.enabled
-      name: loki
-      repository: https://grafana.github.io/helm-charts
-      version: 5.40.1
-    description: Helm chart for Grafana Loki in simple, scalable mode
-    digest: 8e7a78824686d35e0b7c5652f5578d571e68cbbe5f0238f5f7091846455fd5b6
-    home: https://github.com/giantswarm/loki-app
-    icon: https://s.giantswarm.io/app-icons/loki-stack/1/dark.svg
-    maintainers:
-    - email: team-atlas@giantswarm.io
-      name: giantswarm/team-atlas
-    name: loki
-    sources:
-    - https://github.com/giantswarm/loki-app
-    type: application
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/loki-0.14.6.tgz
-    version: 0.14.6
   mcp-runbooks:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -69497,20 +69153,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/net-exporter-1.19.0.tgz
     version: 1.19.0
-  - annotations:
-      application.giantswarm.io/team: cabbage
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 1.18.2
-    created: "2023-12-13T11:27:08.743410726Z"
-    description: Helm chart for net-exporter.
-    digest: caf532e5b9f5eb5b158fee68e71f4b919642d6e48788f70fdd38f1d552c8806b
-    home: https://github.com/giantswarm/net-exporter
-    icon: https://s.giantswarm.io/app-icons/prometheus/1/light.svg
-    name: net-exporter
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/net-exporter-1.18.2.tgz
-    version: 1.18.2
   node-exporter-app:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -70388,26 +70030,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/oauth2-proxy-2.14.0.tgz
     version: 2.14.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/oauth2-proxy-2.13.0.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/control-plane-catalog/oauth2-proxy-2.13.0.tgz-meta/README.md
-      application.giantswarm.io/team: team-cabbage
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/control-plane-catalog/oauth2-proxy-2.13.0.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v2
-    appVersion: 7.5.1
-    created: "2023-12-12T15:14:16.477070738Z"
-    description: A reverse proxy that provides authentication with Google, Azure,
-      OpenID Connect and many more identity providers
-    digest: 551449ab205bc57e52be3d822c3bba8742ea4001e2ed438a982342001d28a3c1
-    home: https://github.com/giantswarm/oauth2-proxy-app
-    icon: https://s.giantswarm.io/app-icons/oauth2-proxy/1/light.svg
-    name: oauth2-proxy
-    sources:
-    - https://github.com/oauth2-proxy/oauth2-proxy
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/oauth2-proxy-2.13.0.tgz
-    version: 2.13.0
   observability-bundle:
   - annotations:
       application.giantswarm.io/app-type: bundle
@@ -77579,19 +77201,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/prometheus-meta-operator-4.64.0.tgz
     version: 4.64.0
-  - annotations:
-      application.giantswarm.io/team: atlas
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v2
-    appVersion: 4.63.1
-    created: "2023-12-12T15:02:07.789462089Z"
-    description: The prometheus-meta-operator manages Kubernetes clusters monitoring.
-    digest: 52440fa83999a51d5acf8809221f978eaa92393b59030a576d27fcb6c4960e1e
-    home: https://github.com/giantswarm/prometheus-meta-operator
-    name: prometheus-meta-operator
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/prometheus-meta-operator-4.63.1.tgz
-    version: 4.63.1
   prometheus-remotewrite:
   - annotations:
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/prometheus-remotewrite-1.5.0.tgz-meta/main.yaml
@@ -82585,19 +82194,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/pss-operator-0.3.1.tgz
     version: 0.3.1
-  - annotations:
-      application.giantswarm.io/team: shield
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v2
-    appVersion: 0.3.0
-    created: "2023-12-12T10:40:35.635820637Z"
-    description: Chart holding pss-operator. See https://github.com/giantswarm/giantswarm/issues/28242
-    digest: 1664e040c74f7c3fae308d78a68ecf806744caf45be17fad437b3c71c02aaa7c
-    home: https://github.com/giantswarm/pss-operator
-    name: pss-operator
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/pss-operator-0.3.0.tgz
-    version: 0.3.0
   rbac-operator:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -84345,20 +83941,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/sloth-rules-0.25.0.tgz
     version: 0.25.0
-  - annotations:
-      application.giantswarm.io/team: atlas
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v2
-    created: "2023-12-12T15:18:14.464368137Z"
-    description: SLO definition and implementation for Giant Swarm infrastructure
-    digest: 293a6c799dccd3eb681b7aa8ec26cf90762215a9c2987578dd96c071a15ee7aa
-    home: https://github.com/giantswarm/sloth-rules
-    kubeVersion: '>= 1.19.0-0'
-    name: sloth-rules
-    type: application
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/sloth-rules-0.24.0.tgz
-    version: 0.24.0
   starboard-exporter:
   - annotations:
       io.giantswarm.application.audience: all
@@ -84596,24 +84178,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/starboard-exporter-0.7.7.tgz
     version: 0.7.7
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/control-plane-catalog/starboard-exporter-0.7.6.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/control-plane-catalog/starboard-exporter-0.7.6.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/control-plane-catalog/starboard-exporter-0.7.6.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 0.7.6
-    created: "2023-12-12T15:41:32.168335392Z"
-    description: A Helm chart for starboard-exporter, which exposes Prometheus metrics
-      from Aqua VulnerabilityReport and other custom resources.
-    digest: 9dbe08e5a2745c30a236d61925b26aca85081f0110e0775635177cee73dcf42d
-    home: https://github.com/giantswarm/starboard-exporter
-    icon: https://s.giantswarm.io/app-icons/prometheus/1/light.svg
-    name: starboard-exporter
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/starboard-exporter-0.7.6.tgz
-    version: 0.7.6
   team-stamper:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -86634,17 +86198,6 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/test-infra-1.36.1.tgz
     version: 1.36.1
-  - annotations:
-      application.giantswarm.io/team: honeybadger
-    apiVersion: v1
-    created: "2023-12-14T08:02:32.164447942Z"
-    description: Giant Swarm conformance testing stack.
-    digest: a7d79a732135c4fb7604ca4d28f01cdcca1f43299ea29dd86146924f3674756b
-    home: https://github.com/giantswarm/test-infra
-    name: test-infra
-    urls:
-    - https://giantswarm.github.io/control-plane-catalog/test-infra-1.36.0.tgz
-    version: 1.36.0
   tokend:
   - annotations:
       config.giantswarm.io/version: 1.x.x
@@ -90463,4 +90016,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-13T05:17:24.053708734Z"
+generated: "2026-12-14T06:22:26.728423155Z"

@@ -4080,6 +4080,30 @@ entries:
       artifacthub.io/links: |
         - name: Support
           url: https://github.com/giantswarm/azurefile-csi-driver-app/issues
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/azurefile-csi-driver-app-2.1.2.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/azurefile-csi-driver-app/refs/tags/v2.1.2/README.md
+      io.giantswarm.application.restrictions.cluster-singleton: "true"
+      io.giantswarm.application.restrictions.compatible-providers: azure
+      io.giantswarm.application.restrictions.fixed-namespace: kube-system
+      io.giantswarm.application.restrictions.gpu-instances: "false"
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/azurefile-csi-driver-app/refs/tags/v2.1.2/helm/azurefile-csi-driver-app/values.schema.json
+    apiVersion: v2
+    appVersion: 1.35.11
+    created: "2026-12-15T17:39:17.840031929Z"
+    description: A Helm chart to run Azure CSI driver for Azure File.
+    digest: 5a8590fa140f68e1106a997eade346854dc0950852c00eb23e1b53cd834d03df
+    home: https://github.com/giantswarm/azurefile-csi-driver-app
+    icon: https://s.giantswarm.io/app-icons/azure/1/dark.svg
+    name: azurefile-csi-driver-app
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/azurefile-csi-driver-app-2.1.2.tgz
+    version: 2.1.2
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/azurefile-csi-driver-app/issues
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/azurefile-csi-driver-app-2.1.1.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/azurefile-csi-driver-app/refs/tags/v2.1.1/README.md
       io.giantswarm.application.restrictions.cluster-singleton: "true"
@@ -90216,4 +90240,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-15T15:03:19.675682993Z"
+generated: "2026-12-15T17:39:17.838181435Z"

@@ -2158,6 +2158,27 @@ entries:
       artifacthub.io/links: |
         - name: Support
           url: https://github.com/giantswarm/aws-resolver-rules-operator/issues
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/aws-resolver-rules-operator-0.31.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/aws-resolver-rules-operator/refs/tags/v0.31.0/README.md
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/aws-resolver-rules-operator/refs/tags/v0.31.0/helm/aws-resolver-rules-operator/values.schema.json
+    apiVersion: v2
+    appVersion: 0.31.0
+    created: "2026-12-16T11:00:42.573988157Z"
+    description: Operator for reconciling the Route53 hosted zone and basic records
+      for a cluster, and resolver rules for private clusters.
+    digest: 407921d7dc9db2ebe01f37cac9d93d6b13575a59de3525abba1295d7a2291f11
+    home: https://github.com/giantswarm/aws-resolver-rules-operator
+    icon: https://s.giantswarm.io/app-icons/aws/2/dark.svg
+    name: aws-resolver-rules-operator
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/aws-resolver-rules-operator-0.31.0.tgz
+    version: 0.31.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/aws-resolver-rules-operator/issues
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/aws-resolver-rules-operator-0.30.1.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/aws-resolver-rules-operator/refs/tags/v0.30.1/README.md
       io.giantswarm.application.team: phoenix
@@ -90363,4 +90384,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-16T05:12:32.827254474Z"
+generated: "2026-12-16T11:00:42.5728982Z"

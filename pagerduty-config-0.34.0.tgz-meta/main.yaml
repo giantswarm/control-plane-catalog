@@ -1,0 +1,11 @@
+annotations:
+  application.giantswarm.io/team: moose
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/pagerduty-config/issues\n"
+chartApiVersion: v2
+chartFile: pagerduty-config-0.34.0.tgz
+dateCreated: '2026-12-16T16:36:27.663517Z'
+digest: 7aa0a8a5ff825f8553a4969104ecc5e81115613199e3e2b960b8da772214bdf5
+home: https://github.com/giantswarm/pagerduty-config
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg

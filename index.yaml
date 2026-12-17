@@ -83444,6 +83444,26 @@ entries:
       artifacthub.io/links: |
         - name: Support
           url: https://github.com/giantswarm/silence-operator/issues
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/silence-operator-0.23.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/silence-operator/refs/tags/v0.23.0/README.md
+      io.giantswarm.application.team: atlas
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/silence-operator/refs/tags/v0.23.0/helm/silence-operator/values.schema.json
+    apiVersion: v2
+    appVersion: 0.23.0
+    created: "2026-12-17T09:58:38.073240604Z"
+    description: The silence-operator manages alertmanager silences.
+    digest: 3d6fccae601b12af661b5545b4bb03eefb70b2393641e4cb3c9a4bfd4ba50785
+    home: https://github.com/giantswarm/silence-operator
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    name: silence-operator
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/silence-operator-0.23.0.tgz
+    version: 0.23.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/silence-operator/issues
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/silence-operator-0.22.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/silence-operator/refs/tags/v0.22.0/README.md
       io.giantswarm.application.team: atlas
@@ -90792,4 +90812,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-17T09:58:28.018020513Z"
+generated: "2026-12-17T09:58:38.07201914Z"

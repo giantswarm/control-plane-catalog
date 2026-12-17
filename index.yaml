@@ -41587,6 +41587,30 @@ entries:
           url: https://github.com/giantswarm/crossplane-fn-irsa/issues
       io.giantswarm.application.audience: giantswarm
       io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/crossplane-fn-irsa-0.5.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/crossplane-fn-irsa/refs/tags/v0.5.0/README.md
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/crossplane-fn-irsa/refs/tags/v0.5.0/helm/crossplane-fn-irsa/values.schema.json
+    apiVersion: v2
+    appVersion: 0.5.0
+    created: "2026-12-17T10:38:07.859940752Z"
+    description: Crossplane Composition Function for IRSA (IAM Roles for Service Accounts)
+    digest: 39be14ba5d0b30497dad4bfc71be9f2cedfd3f5efa0950118bf7340292229a24
+    home: https://github.com/giantswarm/crossplane-fn-irsa
+    icon: https://s.giantswarm.io/app-icons/crossplane/1/light.svg
+    name: crossplane-fn-irsa
+    sources:
+    - https://github.com/giantswarm/crossplane-fn-irsa
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/crossplane-fn-irsa-0.5.0.tgz
+    version: 0.5.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/crossplane-fn-irsa/issues
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/crossplane-fn-irsa-0.4.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/crossplane-fn-irsa/refs/tags/v0.4.0/README.md
       io.giantswarm.application.team: phoenix
@@ -90832,4 +90856,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-17T10:34:38.598605799Z"
+generated: "2026-12-17T10:38:07.858756932Z"

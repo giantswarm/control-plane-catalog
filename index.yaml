@@ -48574,6 +48574,26 @@ entries:
       artifacthub.io/links: |
         - name: Support
           url: https://github.com/giantswarm/dns-operator-azure/issues
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/dns-operator-azure-2.7.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/dns-operator-azure/refs/tags/v2.7.0/README.md
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/dns-operator-azure/refs/tags/v2.7.0/helm/dns-operator-azure/values.schema.json
+    apiVersion: v2
+    appVersion: 2.7.0
+    created: "2026-12-17T10:34:38.600091661Z"
+    description: Operator for managing DNS zones and records for CAPZ clusters.
+    digest: f4078dab762ad3a30cf2a704e7d5bef7cedb0bd80ce51c66bee7c903ec42f7fb
+    home: https://github.com/giantswarm/dns-operator-azure
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/dark.svg
+    name: dns-operator-azure
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/dns-operator-azure-2.7.0.tgz
+    version: 2.7.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/dns-operator-azure/issues
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/dns-operator-azure-2.6.2.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/dns-operator-azure/refs/tags/v2.6.2/README.md
       io.giantswarm.application.team: phoenix
@@ -90812,4 +90832,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-17T09:58:38.07201914Z"
+generated: "2026-12-17T10:34:38.598605799Z"

@@ -1,0 +1,11 @@
+annotations:
+  application.giantswarm.io/team: phoenix
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/dns-operator-azure/issues\n"
+chartApiVersion: v2
+chartFile: dns-operator-azure-2.7.0.tgz
+dateCreated: '2026-12-17T10:34:37.468327Z'
+digest: f4078dab762ad3a30cf2a704e7d5bef7cedb0bd80ce51c66bee7c903ec42f7fb
+home: https://github.com/giantswarm/dns-operator-azure
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/dark.svg

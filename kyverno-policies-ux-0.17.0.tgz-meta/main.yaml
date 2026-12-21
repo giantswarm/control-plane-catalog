@@ -1,0 +1,13 @@
+annotations:
+  application.giantswarm.io/audience: giantswarm
+  application.giantswarm.io/managed: 'true'
+  application.giantswarm.io/team: honeybadger
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/kyverno-policies-ux/issues\n"
+chartApiVersion: v2
+chartFile: kyverno-policies-ux-0.17.0.tgz
+dateCreated: '2026-12-21T14:50:01.788141Z'
+digest: 9ac26699d292fc32b2828056590842725b92ad40c4035bfdd57d1f6922ca509a
+home: https://github.com/giantswarm/kyverno-policies-ux
+icon: https://s.giantswarm.io/app-icons/kyverno/1/light.svg

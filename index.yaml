@@ -61400,6 +61400,31 @@ entries:
           url: https://github.com/giantswarm/kyverno-policies-ux/issues
       io.giantswarm.application.audience: giantswarm
       io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/kyverno-policies-ux-0.17.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/kyverno-policies-ux/refs/tags/v0.17.0/README.md
+      io.giantswarm.application.team: honeybadger
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/kyverno-policies-ux/refs/tags/v0.17.0/helm/kyverno-policies-ux/values.schema.json
+    apiVersion: v2
+    appVersion: 0.17.0
+    created: "2026-12-21T14:50:03.358088433Z"
+    description: Giant Swarm policies supporting user experience.
+    digest: 9ac26699d292fc32b2828056590842725b92ad40c4035bfdd57d1f6922ca509a
+    home: https://github.com/giantswarm/kyverno-policies-ux
+    icon: https://s.giantswarm.io/app-icons/kyverno/1/light.svg
+    keywords:
+    - kyverno
+    - policy
+    name: kyverno-policies-ux
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/kyverno-policies-ux-0.17.0.tgz
+    version: 0.17.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/kyverno-policies-ux/issues
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "true"
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/kyverno-policies-ux-0.16.1.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/kyverno-policies-ux/refs/tags/v0.16.1/README.md
       io.giantswarm.application.team: honeybadger
@@ -90602,4 +90627,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-21T08:07:48.647717152Z"
+generated: "2026-12-21T14:50:03.356810945Z"

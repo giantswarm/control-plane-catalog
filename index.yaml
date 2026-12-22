@@ -37366,6 +37366,27 @@ entries:
         - name: Support
           url: https://github.com/giantswarm/cluster-api-provider-aws-app/issues
       config.giantswarm.io/version: 1.x.x
+      io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/cluster-api-provider-aws-2.45.1.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-api-provider-aws-app/refs/tags/v2.45.1/README.md
+      io.giantswarm.application.team: phoenix
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/cluster-api-provider-aws-app/refs/tags/v2.45.1/helm/cluster-api-provider-aws/values.schema.json
+    apiVersion: v2
+    appVersion: 2.45.1
+    created: "2026-12-22T11:53:52.398560569Z"
+    description: Helm chart for cluster-api-provider-aws.
+    digest: 49ba4d11011a02871c26308f880701f6bb7cc53f5338237ef95d17251ade1318
+    home: https://github.com/giantswarm/cluster-api-provider-aws-app
+    icon: https://s.giantswarm.io/app-icons/aws/2/dark.svg
+    name: cluster-api-provider-aws
+    urls:
+    - https://giantswarm.github.io/control-plane-catalog/cluster-api-provider-aws-2.45.1.tgz
+    version: 2.45.1
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/cluster-api-provider-aws-app/issues
+      config.giantswarm.io/version: 1.x.x
       io.giantswarm.application.metadata: https://giantswarm.github.io/control-plane-catalog/cluster-api-provider-aws-2.45.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/cluster-api-provider-aws-app/refs/tags/v2.45.0/README.md
       io.giantswarm.application.team: phoenix
@@ -90654,4 +90675,4 @@ entries:
     urls:
     - https://giantswarm.github.io/control-plane-catalog/vertical-pod-autoscaler-crd-3.0.0.tgz
     version: 3.0.0
-generated: "2026-12-21T17:00:43.346627608Z"
+generated: "2026-12-22T11:53:52.390392475Z"

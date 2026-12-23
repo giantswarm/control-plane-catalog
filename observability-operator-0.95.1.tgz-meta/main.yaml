@@ -1,0 +1,11 @@
+annotations:
+  application.giantswarm.io/team: atlas
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/observability-operator/issues\n"
+chartApiVersion: v2
+chartFile: observability-operator-0.95.1.tgz
+dateCreated: '2026-12-23T15:57:34.619147Z'
+digest: 7305448c64a775e155ed2d381f4b96e77fab983313015b50f23ce9438e40699c
+home: https://github.com/giantswarm/observability-operator
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
